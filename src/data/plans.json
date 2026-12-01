@@ -1,0 +1,66 @@
+{
+  "residencial": [
+    {
+      "name": "Essencial",
+      "speed": 300,
+      "desc": "Um exemplo para a rotina e os estudos.",
+      "items": [
+        "Perfil residencial",
+        "Uso cotidiano",
+        "Condições a confirmar"
+      ]
+    },
+    {
+      "name": "Conecta",
+      "speed": 500,
+      "desc": "Um exemplo para casas com mais dispositivos.",
+      "items": [
+        "Perfil residencial",
+        "Vários dispositivos",
+        "Condições a confirmar"
+      ]
+    },
+    {
+      "name": "Max",
+      "speed": 700,
+      "desc": "Um exemplo para atividades mais intensas.",
+      "items": [
+        "Perfil residencial",
+        "Entretenimento e trabalho",
+        "Condições a confirmar"
+      ]
+    }
+  ],
+  "empresarial": [
+    {
+      "name": "Business Start",
+      "speed": 300,
+      "desc": "Exemplo para pequenos estabelecimentos.",
+      "items": [
+        "Perfil empresarial",
+        "Rotina de trabalho",
+        "Condições a confirmar"
+      ]
+    },
+    {
+      "name": "Business Pro",
+      "speed": 500,
+      "desc": "Exemplo para equipes e operações digitais.",
+      "items": [
+        "Perfil empresarial",
+        "Equipe conectada",
+        "Condições a confirmar"
+      ]
+    },
+    {
+      "name": "Business Max",
+      "speed": 700,
+      "desc": "Exemplo para negócios com maior demanda.",
+      "items": [
+        "Perfil empresarial",
+        "Uso simultâneo",
+        "Condições a confirmar"
+      ]
+    }
+  ]
+}

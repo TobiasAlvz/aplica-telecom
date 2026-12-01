@@ -1,0 +1,16 @@
+---
+import plans from "../data/plans.json";
+---
+<section class="section wrap" id="planos" aria-labelledby="plans-title"><div class="section-head center"><div class="eyebrow">Planos de internet</div><h2 id="plans-title">Uma conexão para cada momento.</h2><p>Explore modelos de planos residenciais e empresariais. Valores, velocidades e benefícios serão definidos pela APLiCA.</p></div><div class="switch" role="group" aria-label="Categoria de planos"><button aria-pressed="true" type="button" data-filter="residencial"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3Z"/></svg> Residencial</button><button aria-pressed="false" type="button" data-filter="empresarial"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 13h18m-11 0v2h4v-2"/></svg> Empresarial</button></div><p class="fine" id="plan-region" aria-live="polite">Exibindo exemplos gerais, sem confirmação de cobertura.</p><div class="plan-grid">
+{Object.entries(plans).flatMap(([group, entries]) => entries.map((plan, index) => (
+  <article class:list={['plan', { featured: index === 1 }]} data-plan-group={group} hidden={group !== 'residencial'}>
+    <span class="tag">{index === 1 ? 'Destaque visual' : 'Exemplo de plano'}</span>
+    <h3>{plan.name}</h3>
+    <div class="speed">{plan.speed} <small>Mega</small></div>
+    <p class="desc">{plan.desc}</p>
+    <p class="price">Valor sob consulta • Exemplo</p>
+    <ul class="plan-features">{plan.items.map(item => <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6"/></svg>{item}</li>)}</ul>
+    <button class:list={['btn', index === 1 ? 'primary' : 'purple']} type="button" data-plan={plan.name} data-speed={String(plan.speed)}>Ver detalhes <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+  </article>
+)))}
+</div><p class="fine">Todos os planos acima são fictícios, exclusivamente para apresentação do layout. Não constituem oferta comercial.</p></section>
